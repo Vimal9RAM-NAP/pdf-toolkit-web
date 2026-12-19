@@ -1,5 +1,10 @@
 # PDF Converse
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PDF.js](https://img.shields.io/badge/PDF.js-FF0000?style=for-the-badge)
+![PDF-lib](https://img.shields.io/badge/PDF--lib-0055D4?style=for-the-badge)
 A browser-based PDF toolkit for managing, modifying, and converting PDF documents. PDF Converse provides six document operations through a simple interface, using JavaScript and browser-based libraries to process files locally.
 
 ## Overview
