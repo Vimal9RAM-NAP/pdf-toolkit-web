@@ -1,6 +1,6 @@
 # PDF Converse
 
-A browser-based PDF toolkit for managing, modifying, and converting PDF documents. PDF Converse provides six document operations through a simple interface, using JavaScript and browser-based libraries to process files locally.\
+A browser-based PDF toolkit for managing, modifying, and converting PDF documents. PDF Converse provides six document operations through a simple interface, using JavaScript and browser-based libraries to process files locally.
 
 ## Overview
 
